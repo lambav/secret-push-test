@@ -1,0 +1,2 @@
+aws_access_key_id = AKIAZ3Q7M5N2P8R4T6VB
+aws_secret_access_key = k9PmX2vQ8nL4rT7yW1zB5cF3hJ6mN0pQ4sV8xZ2a
